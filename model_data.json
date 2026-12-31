@@ -1,14 +1,14 @@
 {
   "current": {
-    "date": "2026-12-30",
-    "price": 24729.82,
-    "prev_price": 24936.33,
-    "change_1d": -0.83,
-    "drawdown": -10.4,
-    "rsi": 57.3,
-    "change_20d": -0.28,
-    "percentile": 41.8,
-    "vix": 16.82,
+    "date": "2026-12-31",
+    "price": 24469.52,
+    "prev_price": 24729.82,
+    "change_1d": -1.05,
+    "drawdown": -11.34,
+    "rsi": 63.9,
+    "change_20d": -0.89,
+    "percentile": 38.9,
+    "vix": 17.86,
     "high_252": 27599.79
   },
   "price_data": [
@@ -2019,6 +2019,14 @@
       "rsi": 57.3,
       "vix": 16.82,
       "percentile": 41.8
+    },
+    {
+      "date": "2026-12-31",
+      "close": 24469.52,
+      "dd": -11.34,
+      "rsi": 63.9,
+      "vix": 17.86,
+      "percentile": 38.9
     }
   ],
   "signals": [
@@ -2061,5 +2069,5 @@
       "lowest_dd": -18.05
     }
   ],
-  "update_time": "2026-12-30 23:41:20"
+  "update_time": "2026-12-31 20:44:38"
 }
